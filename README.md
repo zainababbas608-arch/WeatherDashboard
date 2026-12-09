@@ -100,3 +100,6 @@ npm run dev                  # http://localhost:5173
 cities/{city}            latest reading, overwritten on every run
 readings/{city}_{date}   one document per city per day (history)
 ```
+## License
+
+MIT — see [LICENSE](LICENSE).
